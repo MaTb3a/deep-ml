@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**8** solved · 1 problems · 0 labs · 3 math · 4 intuition
+**9** solved · 2 problems · 0 labs · 3 math · 4 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Calculate Cosine Similarity Between Vectors](https://www.deep-ml.com/problems/76) | easy | 2026-12-20 | [solution](problems/0076-calculate-cosine-similarity-between-vectors) |
+| [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-20 | [solution](problems/0083-dot-product-calculator) |
 
 ## Math
 
